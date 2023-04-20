@@ -8,7 +8,9 @@
  da    | flax-community/dansk-gpt-wiki                | norne-nb     | token-classification | PASSED
  da    | flax-community/dansk-gpt-wiki                | norne-nn     | token-classification | PASSED
  da    | flax-community/dansk-gpt-wiki                | mim-gold-ner | token-classification | PASSED
- da    | flax-community/dansk-gpt-wiki                | wikiann-fo   | token-classification | 0
+ da    | flax-community/dansk-gpt-wiki                | wikiann-fo   | token-classification | PASSED
+ da    | flax-community/dansk-gpt-wiki                | scala-sv     | text-classification  | PASSED
+ da    | flax-community/dansk-gpt-wiki                | scala-da     | text-classification  | 0
  en    | gpt2                                         | swerec       | text-classification  | PASSED
  en    | gpt2                                         | dane         | token-classification | PASSED
  en    | gpt2                                         | angry-tweets | text-classification  | PASSED
@@ -31,20 +33,29 @@
  en    | EleutherAI/gpt-neo-125m                      | scala-nb     | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | scala-nn     | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | scala-is     | text-classification  | PASSED
- en    | EleutherAI/gpt-neo-125m                      | scala-fo     | text-classification  | 2
+ en    | EleutherAI/gpt-neo-125m                      | scala-fo     | text-classification  | PASSED
+ en    | EleutherAI/gpt-neo-125m                      | scandiqa-da  | question-answering   | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ en    | EleutherAI/gpt-neo-125m                      | scandiqa-no  | question-answering   | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ en    | EleutherAI/gpt-neo-125m                      | scandiqa-sv  | question-answering   | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ en    | EleutherAI/gpt-neo-125m                      | speed        | speed                | PASSED
  sv    | birgermoell/swedish-gpt                      | swerec       | text-classfication   | PASSED
  sv    | birgermoell/swedish-gpt                      | dane         | token-classification | PASSED
  sv    | birgermoell/swedish-gpt                      | angry-tweets | text-classification  | PASSED
  sv    | birgermoell/swedish-gpt                      | norec        | text-classification  | PASSED
  sv    | birgermoell/swedish-gpt                      | suc3         | token-classification | PASSED
- sv    | birgermoell/swedish-gpt                      | norne-nb     | token-classification | 3
+ sv    | birgermoell/swedish-gpt                      | norne-nb     | token-classification | PASSED
+ sv    | birgermoell/swedish-gpt                      | norne-nn     | token-classification | 3
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | swerec       | text-classification  | PASSED
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | dane         | token-classification | 4
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | dane         | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | angry-tweets | text-classification  | 4
  sv    | flax-community/swe-gpt-wiki                  | swerec       | text-classification  | PASSED
- sv    | flax-community/swe-gpt-wiki                  | dane         | token-classification | 5
+ sv    | flax-community/swe-gpt-wiki                  | dane         | token-classification | PASSED
+ sv    | flax-community/swe-gpt-wiki                  | angry-tweets | text-classification  | 5
  multi | flax-community/nordic-gpt-wiki               | swerec       | text-classification  | PASSED
- multi | flax-community/nordic-gpt-wiki               | dane         | token-classification | 6
+ multi | flax-community/nordic-gpt-wiki               | dane         | token-classification | PASSED
+ multi | flax-community/nordic-gpt-wiki               | angry-tweets | text-classification  | 6
  sv    | lunde/gpt2-snapsvisor                        | swerec       | text-classification  | PASSED
- sv    | lunde/gpt2-snapsvisor                        | dane         | token-classification | 7
+ sv    | lunde/gpt2-snapsvisor                        | dane         | token-classification | PASSED
+ sv    | lunde/gpt2-snapsvisor                        | angry-tweets | text-classification  | 7
  en    | Isotonic/gpt_neox_225M                       | swerec       | text-classification  | "scandeval.exceptions.InvalidBenchmark: shape '[32, 1050, 12, 255]' is invalid for input of size 103219200"
  multi | ai-forever/mGPT                              | swerec       | text-classification  | "scandeval.exceptions.InvalidBenchmark: CUDA out of memory, even with a batch size of 1!"
