@@ -10,7 +10,9 @@
  da    | flax-community/dansk-gpt-wiki                | mim-gold-ner | token-classification | PASSED
  da    | flax-community/dansk-gpt-wiki                | wikiann-fo   | token-classification | PASSED
  da    | flax-community/dansk-gpt-wiki                | scala-sv     | text-classification  | PASSED
- da    | flax-community/dansk-gpt-wiki                | scala-da     | text-classification  | 0
+ da    | flax-community/dansk-gpt-wiki                | scala-da     | text-classification  | PASSED
+ da    | flax-community/dansk-gpt-wiki                | scala-nb     | text-classification  | PASSED
+ da    | flax-community/dansk-gpt-wiki                | scala-nn     | text-classification  | 0
  en    | gpt2                                         | swerec       | text-classification  | PASSED
  en    | gpt2                                         | dane         | token-classification | PASSED
  en    | gpt2                                         | angry-tweets | text-classification  | PASSED
@@ -18,9 +20,10 @@
  en    | gpt2                                         | suc3         | token-classification | PASSED
  en    | gpt2                                         | norne-nb     | token-classification | PASSED
  en    | gpt2                                         | norne-nn     | token-classification | PASSED
- en    | gpt2                                         | mim-gold-ner | token-classification | 1
+ en    | gpt2                                         | mim-gold-ner | token-classification | PASSED
+ en    | gpt2                                         | scala-sv     | text-classification  | 1
  en    | EleutherAI/gpt-neo-125m                      | swerec       | text-classification  | PASSED
- en    | EleutherAI/gpt-neo-125m                      | dane         | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification"
+ en    | EleutherAI/gpt-neo-125m                      | dane         | token-classification | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification"
  en    | EleutherAI/gpt-neo-125m                      | angry-tweets | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | norec        | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | suc3         | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
@@ -44,7 +47,8 @@
  sv    | birgermoell/swedish-gpt                      | norec        | text-classification  | PASSED
  sv    | birgermoell/swedish-gpt                      | suc3         | token-classification | PASSED
  sv    | birgermoell/swedish-gpt                      | norne-nb     | token-classification | PASSED
- sv    | birgermoell/swedish-gpt                      | norne-nn     | token-classification | 3
+ sv    | birgermoell/swedish-gpt                      | norne-nn     | token-classification | PASSED
+ sv    | birgermoell/swedish-gpt                      | mim-gold-ner | token-classification | 3
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | swerec       | text-classification  | PASSED
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | dane         | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | angry-tweets | text-classification  | 4
