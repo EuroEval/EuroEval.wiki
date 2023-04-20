@@ -15,7 +15,8 @@
  en    | gpt2                                         | norec        | text-classification  | PASSED
  en    | gpt2                                         | suc3         | token-classification | PASSED
  en    | gpt2                                         | norne-nb     | token-classification | PASSED
- en    | gpt2                                         | norne-nn     | token-classification | 1
+ en    | gpt2                                         | norne-nn     | token-classification | PASSED
+ en    | gpt2                                         | mim-gold-ner | token-classification | 1
  en    | EleutherAI/gpt-neo-125m                      | swerec       | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | dane         | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification"
  en    | EleutherAI/gpt-neo-125m                      | angry-tweets | text-classification  | PASSED
@@ -37,7 +38,8 @@
  sv    | birgermoell/swedish-gpt                      | norec        | text-classification  | PASSED
  sv    | birgermoell/swedish-gpt                      | suc3         | token-classification | PASSED
  sv    | birgermoell/swedish-gpt                      | norne-nb     | token-classification | 3
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | swerec       | text-classification  | 4
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | swerec       | text-classification  | PASSED
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | dane         | token-classification | 4
  sv    | flax-community/swe-gpt-wiki                  | swerec       | text-classification  | PASSED
  sv    | flax-community/swe-gpt-wiki                  | dane         | token-classification | 5
  multi | flax-community/nordic-gpt-wiki               | swerec       | text-classification  | PASSED
