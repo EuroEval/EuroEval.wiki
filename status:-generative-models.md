@@ -15,8 +15,12 @@
  en    | EleutherAI/gpt-neo-125m       | dane         | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification"
  en    | EleutherAI/gpt-neo-125m       | angry-tweets | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m       | norec        | text-classification  | PASSED
- en    | EleutherAI/gpt-neo-125m       | suc3         | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."\
- en    | EleutherAI/gpt-neo-125m       | norne-nb     | text-classification  | 2
+ en    | EleutherAI/gpt-neo-125m       | suc3         | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ en    | EleutherAI/gpt-neo-125m       | norne-nb     | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ en    | EleutherAI/gpt-neo-125m       | norne-nn     | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ en    | EleutherAI/gpt-neo-125m       | mim-gold-ner | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ en    | EleutherAI/gpt-neo-125m       | wikiann-fo   | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ en    | EleutherAI/gpt-neo-125m       | scala-sv     | text-classification  | 2
  sv    | birgermoell/swedish-gpt       | swerec       | text-classfication   | PASSED
  sv    | birgermoell/swedish-gpt       | dane         | token-classification | 3
  en    | Isotonic/gpt_neox_225M        | swerec       | text-classification  | "scandeval.exceptions.InvalidBenchmark: shape '[32, 1050, 12, 255]' is invalid for input of size 103219200"
