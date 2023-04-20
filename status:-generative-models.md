@@ -5,7 +5,8 @@
  da    | flax-community/dansk-gpt-wiki | angry-tweets | text-classification  | PASSED
  da    | flax-community/dansk-gpt-wiki | norec        | text-classification  | PASSED
  da    | flax-community/dansk-gpt-wiki | suc3         | token-classification | PASSED
- da    | flax-community/dansk-gpt-wiki | norne-nb     | token-classification | 0
+ da    | flax-community/dansk-gpt-wiki | norne-nb     | token-classification | PASSED
+ da    | flax-community/dansk-gpt-wiki | norne-nn     | token-classification | 0
  en    | gpt2                          | swerec       | text-classification  | PASSED
  en    | gpt2                          | dane         | token-classification | PASSED
  en    | gpt2                          | angry-tweets | token-classification | PASSED
@@ -20,8 +21,10 @@
  en    | EleutherAI/gpt-neo-125m       | norne-nn     | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
  en    | EleutherAI/gpt-neo-125m       | mim-gold-ner | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
  en    | EleutherAI/gpt-neo-125m       | wikiann-fo   | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
- en    | EleutherAI/gpt-neo-125m       | scala-sv     | text-classification  | 2
+ en    | EleutherAI/gpt-neo-125m       | scala-sv     | text-classification  | PASSED
+ en    | EleutherAI/gpt-neo-125m       | scala-da     | text-classification  | 2
  sv    | birgermoell/swedish-gpt       | swerec       | text-classfication   | PASSED
- sv    | birgermoell/swedish-gpt       | dane         | token-classification | 3
+ sv    | birgermoell/swedish-gpt       | dane         | token-classification | PASSED
+ sv    | birgermoell/swedish-gpt       | angry-tweets | text-classification  | 3
  en    | Isotonic/gpt_neox_225M        | swerec       | text-classification  | "scandeval.exceptions.InvalidBenchmark: shape '[32, 1050, 12, 255]' is invalid for input of size 103219200"
  multi | ai-forever/mGPT               | swerec       | text-classification  | "scandeval.exceptions.InvalidBenchmark: CUDA out of memory, even with a batch size of 1!"
