@@ -11,7 +11,8 @@
  en    | gpt2                                         | dane         | token-classification | PASSED
  en    | gpt2                                         | angry-tweets | token-classification | PASSED
  en    | gpt2                                         | norec        | text-classification  | PASSED
- en    | gpt2                                         | suc3         | token-classification | 1
+ en    | gpt2                                         | suc3         | token-classification | PASSED
+ en    | gpt2                                         | norne-nb     | token-classification | 1
  en    | EleutherAI/gpt-neo-125m                      | swerec       | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | dane         | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification"
  en    | EleutherAI/gpt-neo-125m                      | angry-tweets | text-classification  | PASSED
@@ -26,7 +27,9 @@
  sv    | birgermoell/swedish-gpt                      | swerec       | text-classfication   | PASSED
  sv    | birgermoell/swedish-gpt                      | dane         | token-classification | PASSED
  sv    | birgermoell/swedish-gpt                      | angry-tweets | text-classification  | 3
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | swerec | text-classification  | 4
- sv    | flax-community/swe-gpt-wiki   | swerec       | text-classification  | 5
- en    | Isotonic/gpt_neox_225M        | swerec       | text-classification  | "scandeval.exceptions.InvalidBenchmark: shape '[32, 1050, 12, 255]' is invalid for input of size 103219200"
- multi | ai-forever/mGPT               | swerec       | text-classification  | "scandeval.exceptions.InvalidBenchmark: CUDA out of memory, even with a batch size of 1!"
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | swerec       | text-classification  | 4
+ sv    | flax-community/swe-gpt-wiki                  | swerec       | text-classification  | 5
+ multi | flax-community/nordic-gpt-wiki               | swerec       | text-classification  | 6
+ sv    | lunde/gpt2-snapsvisor                        | swerec       | text-classification  | 7
+ en    | Isotonic/gpt_neox_225M                       | swerec       | text-classification  | "scandeval.exceptions.InvalidBenchmark: shape '[32, 1050, 12, 255]' is invalid for input of size 103219200"
+ multi | ai-forever/mGPT                              | swerec       | text-classification  | "scandeval.exceptions.InvalidBenchmark: CUDA out of memory, even with a batch size of 1!"
