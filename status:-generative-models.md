@@ -14,7 +14,8 @@
  da    | flax-community/dansk-gpt-wiki                | scala-nb     | text-classification  | PASSED
  da    | flax-community/dansk-gpt-wiki                | scala-nn     | text-classification  | PASSED
  da    | flax-community/dansk-gpt-wiki                | scala-is     | text-classification  | PASSED
- da    | flax-community/dansk-gpt-wiki                | scala-fo     | text-classification  | 0
+ da    | flax-community/dansk-gpt-wiki                | scala-fo     | text-classification  | PASSED
+ da    | flax-community/dansk-gpt-wiki                | scandiqa-da  | question-answering   | 0
  en    | gpt2                                         | swerec       | text-classification  | PASSED
  en    | gpt2                                         | dane         | token-classification | PASSED
  en    | gpt2                                         | angry-tweets | text-classification  | PASSED
