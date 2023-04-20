@@ -7,7 +7,8 @@
  da    | flax-community/dansk-gpt-wiki                | suc3         | token-classification | PASSED
  da    | flax-community/dansk-gpt-wiki                | norne-nb     | token-classification | PASSED
  da    | flax-community/dansk-gpt-wiki                | norne-nn     | token-classification | PASSED
- da    | flax-community/dansk-gpt-wiki                | mim-gold-ner | token-classification | 0
+ da    | flax-community/dansk-gpt-wiki                | mim-gold-ner | token-classification | PASSED
+ da    | flax-community/dansk-gpt-wiki                | wikiann-fo   | token-classification | 0
  en    | gpt2                                         | swerec       | text-classification  | PASSED
  en    | gpt2                                         | dane         | token-classification | PASSED
  en    | gpt2                                         | angry-tweets | text-classification  | PASSED
@@ -28,12 +29,14 @@
  en    | EleutherAI/gpt-neo-125m                      | scala-da     | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | scala-nb     | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | scala-nn     | text-classification  | PASSED
- en    | EleutherAI/gpt-neo-125m                      | scala-is     | text-classification  | 2
+ en    | EleutherAI/gpt-neo-125m                      | scala-is     | text-classification  | PASSED
+ en    | EleutherAI/gpt-neo-125m                      | scala-fo     | text-classification  | 2
  sv    | birgermoell/swedish-gpt                      | swerec       | text-classfication   | PASSED
  sv    | birgermoell/swedish-gpt                      | dane         | token-classification | PASSED
  sv    | birgermoell/swedish-gpt                      | angry-tweets | text-classification  | PASSED
  sv    | birgermoell/swedish-gpt                      | norec        | text-classification  | PASSED
- sv    | birgermoell/swedish-gpt                      | suc3         | token-classification | 3
+ sv    | birgermoell/swedish-gpt                      | suc3         | token-classification | PASSED
+ sv    | birgermoell/swedish-gpt                      | norne-nb     | token-classification | 3
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | swerec       | text-classification  | 4
  sv    | flax-community/swe-gpt-wiki                  | swerec       | text-classification  | PASSED
  sv    | flax-community/swe-gpt-wiki                  | dane         | token-classification | 5
