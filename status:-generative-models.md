@@ -13,6 +13,7 @@
  en    | EleutherAI/gpt-neo-125m       | dane         | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification"
  en    | EleutherAI/gpt-neo-125m       | angry-tweets | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m       | norec        | text-classficaiton   | 2
- sv    | birgermoell/swedish-gpt       | swerec       | text-classfication   | 
+ sv    | birgermoell/swedish-gpt       | swerec       | text-classfication   | PASSED
+ sv    | birgermoell/swedish-gpt       | dane         | token-classfication  | 3
  en    | Isotonic/gpt_neox_225M        | swerec       | text-classification  | "scandeval.exceptions.InvalidBenchmark: shape '[32, 1050, 12, 255]' is invalid for input of size 103219200"
  multi | ai-forever/mGPT               | swerec       | text-classification  | "scandeval.exceptions.InvalidBenchmark: CUDA out of memory, even with a batch size of 1!"
