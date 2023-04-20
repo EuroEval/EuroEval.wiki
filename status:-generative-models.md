@@ -33,17 +33,17 @@
  en    | EleutherAI/gpt-neo-125m                      | suc3         | token-classification | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
  en    | EleutherAI/gpt-neo-125m                      | norne-nb     | token-classification | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
  en    | EleutherAI/gpt-neo-125m                      | norne-nn     | token-classification | 2 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
- en    | EleutherAI/gpt-neo-125m                      | mim-gold-ner | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
- en    | EleutherAI/gpt-neo-125m                      | wikiann-fo   | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ en    | EleutherAI/gpt-neo-125m                      | mim-gold-ner | token-classification | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ en    | EleutherAI/gpt-neo-125m                      | wikiann-fo   | token-classification | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
  en    | EleutherAI/gpt-neo-125m                      | scala-sv     | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | scala-da     | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | scala-nb     | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | scala-nn     | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | scala-is     | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | scala-fo     | text-classification  | PASSED
- en    | EleutherAI/gpt-neo-125m                      | scandiqa-da  | question-answering   | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- en    | EleutherAI/gpt-neo-125m                      | scandiqa-no  | question-answering   | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- en    | EleutherAI/gpt-neo-125m                      | scandiqa-sv  | question-answering   | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ en    | EleutherAI/gpt-neo-125m                      | scandiqa-da  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ en    | EleutherAI/gpt-neo-125m                      | scandiqa-no  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ en    | EleutherAI/gpt-neo-125m                      | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  en    | EleutherAI/gpt-neo-125m                      | speed        | speed                | PASSED
  sv    | birgermoell/swedish-gpt                      | swerec       | text-classfication   | PASSED
  sv    | birgermoell/swedish-gpt                      | dane         | token-classification | PASSED
@@ -56,14 +56,14 @@
  sv    | birgermoell/swedish-gpt                      | wikiann-fo   | token-classification | PASSED
  sv    | birgermoell/swedish-gpt                      | scala-sv     | text-classification  | 3
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | swerec       | text-classification  | PASSED
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | dane         | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | dane         | token-classification | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | angry-tweets | text-classification  | PASSED
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | norec        | text-classification  | PASSED
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | suc3         | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | norne-nb     | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | norne-nn     | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | mim-gold-ner | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | wikiann-fo   | token-classification | "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | suc3         | token-classification | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | norne-nb     | token-classification | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | norne-nn     | token-classification | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | mim-gold-ner | token-classification | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | wikiann-fo   | token-classification | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scala-sv     | text-classification  | PASSED
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scala-da     | text-classification  | 4
  sv    | flax-community/swe-gpt-wiki                  | swerec       | text-classification  | PASSED
@@ -84,5 +84,5 @@
  sv    | lunde/gpt2-snapsvisor                        | nore3c       | text-classification  | PASSED
  sv    | lunde/gpt2-snapsvisor                        | suc3         | text-classification  | PASSED
  sv    | lunde/gpt2-snapsvisor                        | norne-nb     | text-classification  | 7
- en    | Isotonic/gpt_neox_225M                       | swerec       | text-classification  | "scandeval.exceptions.InvalidBenchmark: shape '[32, 1050, 12, 255]' is invalid for input of size 103219200"
- multi | ai-forever/mGPT                              | swerec       | text-classification  | "scandeval.exceptions.InvalidBenchmark: CUDA out of memory, even with a batch size of 1!"
+ en    | Isotonic/gpt_neox_225M                       | swerec       | text-classification  | ERROR "scandeval.exceptions.InvalidBenchmark: shape '[32, 1050, 12, 255]' is invalid for input of size 103219200"
+ multi | ai-forever/mGPT                              | swerec       | text-classification  | ERROR "scandeval.exceptions.InvalidBenchmark: CUDA out of memory, even with a batch size of 1!"
