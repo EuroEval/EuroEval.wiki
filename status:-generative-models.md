@@ -15,7 +15,7 @@
  da    | flax-community/dansk-gpt-wiki                | scala-nn     | text-classification  | PASSED
  da    | flax-community/dansk-gpt-wiki                | scala-is     | text-classification  | PASSED
  da    | flax-community/dansk-gpt-wiki                | scala-fo     | text-classification  | PASSED
- da    | flax-community/dansk-gpt-wiki                | scandiqa-da  | question-answering   | 0
+ da    | flax-community/dansk-gpt-wiki                | scandiqa-da  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  en    | gpt2                                         | swerec       | text-classification  | PASSED
  en    | gpt2                                         | dane         | token-classification | PASSED
  en    | gpt2                                         | angry-tweets | text-classification  | PASSED
