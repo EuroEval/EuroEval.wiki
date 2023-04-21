@@ -63,14 +63,14 @@
  no    | pere/norwegian-gpt2                          | mim-gold-ner | token-classification | PASSED
  no    | pere/norwegian-gpt2                          | wikiann-fo   | token-classification | PASSED
  no    | pere/norwegian-gpt2                          | scala-sv     | text-classification  | PASSED
- no    | pere/norwegian-gpt2                          | scala-da     | text-classification  | 4
- no    | pere/norwegian-gpt2                          | scala-nb     | text-classification  | 5
- no    | pere/norwegian-gpt2                          | scala-nn     | text-classification  | 6
- no    | pere/norwegian-gpt2                          | scala-is     | text-classification  | 0
- no    | pere/norwegian-gpt2                          | scala-fo     | text-classification  | 1
- no    | pere/norwegian-gpt2                          | scandiqa-da  | question-answering   | TODO
- no    | pere/norwegian-gpt2                          | scandiqa-no  | question-answering   | TODO
- no    | pere/norwegian-gpt2                          | scandiqa-sv  | question-answering   | TODO
+ no    | pere/norwegian-gpt2                          | scala-da     | text-classification  | PASSED
+ no    | pere/norwegian-gpt2                          | scala-nb     | text-classification  | PASSED
+ no    | pere/norwegian-gpt2                          | scala-nn     | text-classification  | PASSED
+ no    | pere/norwegian-gpt2                          | scala-is     | text-classification  | PASSED
+ no    | pere/norwegian-gpt2                          | scala-fo     | text-classification  | PASSED
+ no    | pere/norwegian-gpt2                          | scandiqa-da  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ no    | pere/norwegian-gpt2                          | scandiqa-no  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ no    | pere/norwegian-gpt2                          | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  en    | EleutherAI/gpt-neo-125m                      | swerec       | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | dane         | token-classification | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification"
  en    | EleutherAI/gpt-neo-125m                      | angry-tweets | text-classification  | PASSED
@@ -101,13 +101,13 @@
  no    | pere/norwegian-gpt2-vgd                      | wikiann-fo   | token-classification | PASSED
  no    | pere/norwegian-gpt2-vgd                      | scala-sv     | text-classification  | PASSED
  no    | pere/norwegian-gpt2-vgd                      | scala-da     | text-classification  | PASSED
- no    | pere/norwegian-gpt2-vgd                      | scala-nb     | text-classification  | 2
- no    | pere/norwegian-gpt2-vgd                      | scala-nn     | text-classification  | TODO
- no    | pere/norwegian-gpt2-vgd                      | scala-is     | text-classification  | TODO
- no    | pere/norwegian-gpt2-vgd                      | scala-fo     | text-classification  | TODO
- no    | pere/norwegian-gpt2-vgd                      | scandiqa-da  | question-answering   | TODO
- no    | pere/norwegian-gpt2-vgd                      | scandiqa-no  | question-answering   | TODO
- no    | pere/norwegian-gpt2-vgd                      | scandiqa-sv  | question-answering   | TODO
+ no    | pere/norwegian-gpt2-vgd                      | scala-nb     | text-classification  | PASSED
+ no    | pere/norwegian-gpt2-vgd                      | scala-nn     | text-classification  | PASSED
+ no    | pere/norwegian-gpt2-vgd                      | scala-is     | text-classification  | 1
+ no    | pere/norwegian-gpt2-vgd                      | scala-fo     | text-classification  | 2
+ no    | pere/norwegian-gpt2-vgd                      | scandiqa-da  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ no    | pere/norwegian-gpt2-vgd                      | scandiqa-no  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ no    | pere/norwegian-gpt2-vgd                      | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  sv    | birgermoell/swedish-gpt                      | swerec       | text-classification  | PASSED
  sv    | birgermoell/swedish-gpt                      | dane         | token-classification | PASSED
  sv    | birgermoell/swedish-gpt                      | angry-tweets | text-classification  | PASSED
@@ -133,13 +133,13 @@
  no    | flax-community/norsk-gpt-wiki                | suc3         | token-classification | PASSED
  no    | flax-community/norsk-gpt-wiki                | norne-nb     | token-classification | PASSED
  no    | flax-community/norsk-gpt-wiki                | norne-nn     | token-classification | PASSED
- no    | flax-community/norsk-gpt-wiki                | mim-gold-ner | token-classification | 3
- no    | flax-community/norsk-gpt-wiki                | wikiann-fo   | token-classification | TODO
- no    | flax-community/norsk-gpt-wiki                | scala-sv     | text-classification  | TODO
- no    | flax-community/norsk-gpt-wiki                | scala-da     | text-classification  | TODO
- no    | flax-community/norsk-gpt-wiki                | scala-nb     | text-classification  | TODO
- no    | flax-community/norsk-gpt-wiki                | scala-nn     | text-classification  | TODO
- no    | flax-community/norsk-gpt-wiki                | scala-is     | text-classification  | TODO
+ no    | flax-community/norsk-gpt-wiki                | mim-gold-ner | token-classification | PASSED
+ no    | flax-community/norsk-gpt-wiki                | wikiann-fo   | token-classification | 3
+ no    | flax-community/norsk-gpt-wiki                | scala-sv     | text-classification  | 4
+ no    | flax-community/norsk-gpt-wiki                | scala-da     | text-classification  | 5
+ no    | flax-community/norsk-gpt-wiki                | scala-nb     | text-classification  | 6
+ no    | flax-community/norsk-gpt-wiki                | scala-nn     | text-classification  | 7
+ no    | flax-community/norsk-gpt-wiki                | scala-is     | text-classification  | 0
  no    | flax-community/norsk-gpt-wiki                | scala-fo     | text-classification  | TODO
  no    | flax-community/norsk-gpt-wiki                | scandiqa-da  | question-answering   | TODO
  no    | flax-community/norsk-gpt-wiki                | scandiqa-no  | question-answering   | TODO
@@ -212,8 +212,8 @@
  sv    | lunde/gpt2-snapsvisor                        | scala-da     | text-classification  | PASSED
  sv    | lunde/gpt2-snapsvisor                        | scala-nb     | text-classification  | PASSED
  sv    | lunde/gpt2-snapsvisor                        | scala-nn     | text-classification  | PASSED
- sv    | lunde/gpt2-snapsvisor                        | scala-is     | text-classification  | 7
- sv    | lunde/gpt2-snapsvisor                        | scala-fo     | text-classification  | TODO
+ sv    | lunde/gpt2-snapsvisor                        | scala-is     | text-classification  | PASSED
+ sv    | lunde/gpt2-snapsvisor                        | scala-fo     | text-classification  | PASSED
  sv    | lunde/gpt2-snapsvisor                        | scandiqa-da  | question-answering   | TODO
  sv    | lunde/gpt2-snapsvisor                        | scandiqa-no  | question-answering   | TODO
  sv    | lunde/gpt2-snapsvisor                        | scandiqa-sv  | question-answering   | TODO
