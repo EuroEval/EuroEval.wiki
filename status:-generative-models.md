@@ -19,7 +19,23 @@
  da    | flax-community/dansk-gpt-wiki                | scandiqa-no  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  da    | flax-community/dansk-gpt-wiki                | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  no    | pere/norwegian-gpt2-social                   | swerec       | text-classification  | PASSED
- no    | pere/norwegian-gpt2-social                   | dane         | token-classification | 0
+ no    | pere/norwegian-gpt2-social                   | dane         | token-classification | PASSED
+ no    | pere/norwegian-gpt2-social                   | angry-tweets | text-classification  | 0
+ no    | pere/norwegian-gpt2-social                   | norec        | text-classification  | TODO
+ no    | pere/norwegian-gpt2-social                   | suc3         | token-classification | TODO
+ no    | pere/norwegian-gpt2-social                   | norne-nb     | token-classification | TODO
+ no    | pere/norwegian-gpt2-social                   | norne-nn     | token-classification | TODO
+ no    | pere/norwegian-gpt2-social                   | mim-gold-ner | token-classification | TODO
+ no    | pere/norwegian-gpt2-social                   | wikiann-fo   | token-classification | TODO
+ no    | pere/norwegian-gpt2-social                   | scala-sv     | text-classification  | TODO
+ no    | pere/norwegian-gpt2-social                   | scala-da     | text-classification  | TODO
+ no    | pere/norwegian-gpt2-social                   | scala-nb     | text-classification  | TODO
+ no    | pere/norwegian-gpt2-social                   | scala-nn     | text-classification  | TODO
+ no    | pere/norwegian-gpt2-social                   | scala-is     | text-classification  | TODO
+ no    | pere/norwegian-gpt2-social                   | scala-fo     | text-classification  | TODO
+ no    | pere/norwegian-gpt2-social                   | scandiqa-da  | question-answering   | TODO
+ no    | pere/norwegian-gpt2-social                   | scandiqa-no  | question-answering   | TODO
+ no    | pere/norwegian-gpt2-social                   | scandiqa-sv  | question-answering   | TODO
  en    | gpt2                                         | swerec       | text-classification  | PASSED
  en    | gpt2                                         | dane         | token-classification | PASSED
  en    | gpt2                                         | angry-tweets | text-classification  | PASSED
@@ -59,7 +75,8 @@
  en    | EleutherAI/gpt-neo-125m                      | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  en    | EleutherAI/gpt-neo-125m                      | speed        | speed                | PASSED
  no    | pere/norwegian-gpt2-vgd                      | swerec       | text-classification  | PASSED
- no    | pere/norwegian-gpt2-vgd                      | dane         | token-classification | 2
+ no    | pere/norwegian-gpt2-vgd                      | dane         | token-classification | PASSED
+ no    | pere/norwegian-gpt2-vgd                      | angry-tweets | text-classification  | 2
  sv    | birgermoell/swedish-gpt                      | swerec       | text-classification  | PASSED
  sv    | birgermoell/swedish-gpt                      | dane         | token-classification | PASSED
  sv    | birgermoell/swedish-gpt                      | angry-tweets | text-classification  | PASSED
