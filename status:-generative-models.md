@@ -148,8 +148,8 @@
  sv    | flax-community/swe-gpt-wiki                  | wikiann-fo   | token-classification | PASSED
  sv    | flax-community/swe-gpt-wiki                  | scala-sv     | text-classification  | PASSED
  sv    | flax-community/swe-gpt-wiki                  | scala-da     | text-classification  | PASSED
- sv    | flax-community/swe-gpt-wiki                  | scala-nb     | text-classification  | 5
- sv    | flax-community/swe-gpt-wiki                  | scala-nn     | text-classification  | TODO
+ sv    | flax-community/swe-gpt-wiki                  | scala-nb     | text-classification  | PASSED
+ sv    | flax-community/swe-gpt-wiki                  | scala-nn     | text-classification  | 5
  sv    | flax-community/swe-gpt-wiki                  | scala-is     | text-classification  | TODO
  sv    | flax-community/swe-gpt-wiki                  | scala-fo     | text-classification  | TODO
  sv    | flax-community/swe-gpt-wiki                  | scandiqa-da  | text-classification  | TODO
@@ -167,8 +167,8 @@
  multi | flax-community/nordic-gpt-wiki               | scala-sv     | text-classification  | PASSED
  multi | flax-community/nordic-gpt-wiki               | scala-da     | text-classification  | PASSED
  multi | flax-community/nordic-gpt-wiki               | scala-nb     | text-classification  | PASSED
- multi | flax-community/nordic-gpt-wiki               | scala-nn     | text-classification  | 6
- multi | flax-community/nordic-gpt-wiki               | scala-is     | text-classification  | TODO
+ multi | flax-community/nordic-gpt-wiki               | scala-nn     | text-classification  | PASSED
+ multi | flax-community/nordic-gpt-wiki               | scala-is     | text-classification  | 6
  multi | flax-community/nordic-gpt-wiki               | scala-fo     | text-classification  | TODO
  multi | flax-community/nordic-gpt-wiki               | scandiqa-da  | question-answering   | TODO
  multi | flax-community/nordic-gpt-wiki               | scandiqa-no  | question-answering   | TODO
