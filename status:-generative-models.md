@@ -25,8 +25,8 @@
  no    | pere/norwegian-gpt2-social                   | suc3         | token-classification | PASSED
  no    | pere/norwegian-gpt2-social                   | norne-nb     | token-classification | PASSED
  no    | pere/norwegian-gpt2-social                   | norne-nn     | token-classification | PASSED
- no    | pere/norwegian-gpt2-social                   | mim-gold-ner | token-classification | 0
- no    | pere/norwegian-gpt2-social                   | wikiann-fo   | token-classification | TODO
+ no    | pere/norwegian-gpt2-social                   | mim-gold-ner | token-classification | PASSED
+ no    | pere/norwegian-gpt2-social                   | wikiann-fo   | token-classification | 0
  no    | pere/norwegian-gpt2-social                   | scala-sv     | text-classification  | PASSED
  no    | pere/norwegian-gpt2-social                   | scala-da     | text-classification  | PASSED
  no    | pere/norwegian-gpt2-social                   | scala-nb     | text-classification  | PASSED
