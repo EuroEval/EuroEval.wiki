@@ -58,7 +58,8 @@
  en    | EleutherAI/gpt-neo-125m                      | scandiqa-no  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  en    | EleutherAI/gpt-neo-125m                      | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  en    | EleutherAI/gpt-neo-125m                      | speed        | speed                | PASSED
- sv    | birgermoell/swedish-gpt                      | swerec       | text-classfication   | PASSED
+ no    | pere/norwegian-gpt2-vgd                      | swerec       | text-classification  | 2
+ sv    | birgermoell/swedish-gpt                      | swerec       | text-classification  | PASSED
  sv    | birgermoell/swedish-gpt                      | dane         | token-classification | PASSED
  sv    | birgermoell/swedish-gpt                      | angry-tweets | text-classification  | PASSED
  sv    | birgermoell/swedish-gpt                      | norec        | text-classification  | PASSED
@@ -71,8 +72,8 @@
  sv    | birgermoell/swedish-gpt                      | scala-da     | text-classification  | PASSED
  sv    | birgermoell/swedish-gpt                      | scala-nb     | text-classification  | PASSED
  sv    | birgermoell/swedish-gpt                      | scala-nn     | text-classification  | PASSED
- sv    | birgermoell/swedish-gpt                      | scala-is     | text-classification  | 3
- sv    | birgermoell/swedish-gpt                      | scala-fo     | text-classification  | TODO
+ sv    | birgermoell/swedish-gpt                      | scala-is     | text-classification  | PASSED
+ sv    | birgermoell/swedish-gpt                      | scala-fo     | text-classification  | 3
  sv    | birgermoell/swedish-gpt                      | scandiqa-da  | question-answering   | TODO
  sv    | birgermoell/swedish-gpt                      | scandiqa-no  | question-answering   | TODO
  sv    | birgermoell/swedish-gpt                      | scandiqa-sv  | question-answering   | TODO
