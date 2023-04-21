@@ -18,6 +18,7 @@
  da    | flax-community/dansk-gpt-wiki                | scandiqa-da  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  da    | flax-community/dansk-gpt-wiki                | scandiqa-no  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  da    | flax-community/dansk-gpt-wiki                | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+
 -------+----------------------------------------------+--------------+----------------------+---------
  no    | pere/norwegian-gpt2-social                   | swerec       | text-classification  | PASSED
  no    | pere/norwegian-gpt2-social                   | dane         | token-classification | PASSED
