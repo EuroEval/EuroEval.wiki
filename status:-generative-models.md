@@ -18,6 +18,8 @@
  da    | flax-community/dansk-gpt-wiki                | scandiqa-da  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  da    | flax-community/dansk-gpt-wiki                | scandiqa-no  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  da    | flax-community/dansk-gpt-wiki                | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ no    | pere/norwegian-gpt2-social                   | swerec       | text-classification  | 0
+ no    | pere/norwegian-gpt2-social                   | dane         | token-classification | TODO
  en    | gpt2                                         | swerec       | text-classification  | PASSED
  en    | gpt2                                         | dane         | token-classification | PASSED
  en    | gpt2                                         | angry-tweets | text-classification  | PASSED
@@ -31,10 +33,12 @@
  en    | gpt2                                         | scala-nb     | text-classification  | PASSED
  en    | gpt2                                         | scala-nn     | text-classification  | PASSED
  en    | gpt2                                         | scala-is     | text-classification  | PASSED
- en    | gpt2                                         | scala-fo     | text-classification  | 1
- en    | gpt2                                         | scandiqa-da  | question-answering   | TODO
- en    | gpt2                                         | scandiqa-no  | question-answering   | TODO
- en    | gpt2                                         | scandiqa-sv  | question-answering   | TODO
+ en    | gpt2                                         | scala-fo     | text-classification  | PASSED
+ en    | gpt2                                         | scandiqa-da  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ en    | gpt2                                         | scandiqa-no  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ en    | gpt2                                         | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ no    | pere/norwegian-gpt2                          | swerec       | text-classification  | 1
+ no    | pere/norwegian-gpt2                          | dane         | token-classification | TODO
  en    | EleutherAI/gpt-neo-125m                      | swerec       | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | dane         | token-classification | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification"
  en    | EleutherAI/gpt-neo-125m                      | angry-tweets | text-classification  | PASSED
@@ -43,7 +47,7 @@
  en    | EleutherAI/gpt-neo-125m                      | norne-nb     | token-classification | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
  en    | EleutherAI/gpt-neo-125m                      | norne-nn     | token-classification | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
  en    | EleutherAI/gpt-neo-125m                      | mim-gold-ner | token-classification | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
- en    | EleutherAI/gpt-neo-125m                      | wikiann-fo   | token-classification | 2 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ en    | EleutherAI/gpt-neo-125m                      | wikiann-fo   | token-classification | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
  en    | EleutherAI/gpt-neo-125m                      | scala-sv     | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | scala-da     | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | scala-nb     | text-classification  | PASSED
@@ -66,8 +70,8 @@
  sv    | birgermoell/swedish-gpt                      | scala-sv     | text-classification  | PASSED
  sv    | birgermoell/swedish-gpt                      | scala-da     | text-classification  | PASSED
  sv    | birgermoell/swedish-gpt                      | scala-nb     | text-classification  | PASSED
- sv    | birgermoell/swedish-gpt                      | scala-nn     | text-classification  | 3
- sv    | birgermoell/swedish-gpt                      | scala-is     | text-classification  | TODO
+ sv    | birgermoell/swedish-gpt                      | scala-nn     | text-classification  | PASSED
+ sv    | birgermoell/swedish-gpt                      | scala-is     | text-classification  | 3
  sv    | birgermoell/swedish-gpt                      | scala-fo     | text-classification  | TODO
  sv    | birgermoell/swedish-gpt                      | scandiqa-da  | question-answering   | TODO
  sv    | birgermoell/swedish-gpt                      | scandiqa-no  | question-answering   | TODO
@@ -147,3 +151,4 @@
  multi | ai-forever/mGPT                              | swerec       | text-classification  | ERROR "InvalidBenchmark: CUDA out of memory, even with a batch size of 1!"
  no    | NbAiLab/nb-gpt-j-6B                          | swerec       | text-classification  | ERROR "InvalidBenchmark: CUDA out of memory, even with a batch size of 1!"
  is    | jonfd/gpt2-igc-is                            | swerec       | text-classification  | ERROR "InvalidBenchmark: false INTERNAL ASSERT FAILED at "../c10/cuda/CUDAGraphsC10Utils.h":73, please report a bug to PyTorch. Unknown CUDA graph CaptureStatus32759"
+ no    | NbAiLab/nb-gpt-j-6B-alpaca                   | swerec       | text-classification  | ERROR "InvalidBenchmark: CUDA out of memory, even with a batch size of 1!"
