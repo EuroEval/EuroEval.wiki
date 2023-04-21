@@ -61,13 +61,13 @@
  no    | pere/norwegian-gpt2                          | norne-nb     | token-classification | PASSED
  no    | pere/norwegian-gpt2                          | norne-nn     | token-classification | PASSED
  no    | pere/norwegian-gpt2                          | mim-gold-ner | token-classification | PASSED
- no    | pere/norwegian-gpt2                          | wikiann-fo   | token-classification | 0
- no    | pere/norwegian-gpt2                          | scala-sv     | text-classification  | 1
+ no    | pere/norwegian-gpt2                          | wikiann-fo   | token-classification | PASSED
+ no    | pere/norwegian-gpt2                          | scala-sv     | text-classification  | PASSED
  no    | pere/norwegian-gpt2                          | scala-da     | text-classification  | 4
  no    | pere/norwegian-gpt2                          | scala-nb     | text-classification  | 5
  no    | pere/norwegian-gpt2                          | scala-nn     | text-classification  | 6
- no    | pere/norwegian-gpt2                          | scala-is     | text-classification  | TODO
- no    | pere/norwegian-gpt2                          | scala-fo     | text-classification  | TODO
+ no    | pere/norwegian-gpt2                          | scala-is     | text-classification  | 0
+ no    | pere/norwegian-gpt2                          | scala-fo     | text-classification  | 1
  no    | pere/norwegian-gpt2                          | scandiqa-da  | question-answering   | TODO
  no    | pere/norwegian-gpt2                          | scandiqa-no  | question-answering   | TODO
  no    | pere/norwegian-gpt2                          | scandiqa-sv  | question-answering   | TODO
@@ -100,8 +100,8 @@
  no    | pere/norwegian-gpt2-vgd                      | mim-gold-ner | token-classification | PASSED
  no    | pere/norwegian-gpt2-vgd                      | wikiann-fo   | token-classification | PASSED
  no    | pere/norwegian-gpt2-vgd                      | scala-sv     | text-classification  | PASSED
- no    | pere/norwegian-gpt2-vgd                      | scala-da     | text-classification  | 2
- no    | pere/norwegian-gpt2-vgd                      | scala-nb     | text-classification  | TODO
+ no    | pere/norwegian-gpt2-vgd                      | scala-da     | text-classification  | PASSED
+ no    | pere/norwegian-gpt2-vgd                      | scala-nb     | text-classification  | 2
  no    | pere/norwegian-gpt2-vgd                      | scala-nn     | text-classification  | TODO
  no    | pere/norwegian-gpt2-vgd                      | scala-is     | text-classification  | TODO
  no    | pere/norwegian-gpt2-vgd                      | scala-fo     | text-classification  | TODO
@@ -132,8 +132,8 @@
  no    | flax-community/norsk-gpt-wiki                | norec        | text-classification  | PASSED
  no    | flax-community/norsk-gpt-wiki                | suc3         | token-classification | PASSED
  no    | flax-community/norsk-gpt-wiki                | norne-nb     | token-classification | PASSED
- no    | flax-community/norsk-gpt-wiki                | norne-nn     | token-classification | 3
- no    | flax-community/norsk-gpt-wiki                | mim-gold-ner | token-classification | TODO
+ no    | flax-community/norsk-gpt-wiki                | norne-nn     | token-classification | PASSED
+ no    | flax-community/norsk-gpt-wiki                | mim-gold-ner | token-classification | 3
  no    | flax-community/norsk-gpt-wiki                | wikiann-fo   | token-classification | TODO
  no    | flax-community/norsk-gpt-wiki                | scala-sv     | text-classification  | TODO
  no    | flax-community/norsk-gpt-wiki                | scala-da     | text-classification  | TODO
