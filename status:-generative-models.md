@@ -20,8 +20,8 @@
  da    | flax-community/dansk-gpt-wiki                | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  no    | pere/norwegian-gpt2-social                   | swerec       | text-classification  | PASSED
  no    | pere/norwegian-gpt2-social                   | dane         | token-classification | PASSED
- no    | pere/norwegian-gpt2-social                   | angry-tweets | text-classification  | 0
- no    | pere/norwegian-gpt2-social                   | norec        | text-classification  | TODO
+ no    | pere/norwegian-gpt2-social                   | angry-tweets | text-classification  | PASSED
+ no    | pere/norwegian-gpt2-social                   | norec        | text-classification  | 0
  no    | pere/norwegian-gpt2-social                   | suc3         | token-classification | TODO
  no    | pere/norwegian-gpt2-social                   | norne-nb     | token-classification | TODO
  no    | pere/norwegian-gpt2-social                   | norne-nn     | token-classification | TODO
@@ -76,7 +76,8 @@
  en    | EleutherAI/gpt-neo-125m                      | speed        | speed                | PASSED
  no    | pere/norwegian-gpt2-vgd                      | swerec       | text-classification  | PASSED
  no    | pere/norwegian-gpt2-vgd                      | dane         | token-classification | PASSED
- no    | pere/norwegian-gpt2-vgd                      | angry-tweets | text-classification  | 2
+ no    | pere/norwegian-gpt2-vgd                      | angry-tweets | text-classification  | PASSED
+ no    | pere/norwegian-gpt2-vgd                      | norec        | text-classification  | 2
  sv    | birgermoell/swedish-gpt                      | swerec       | text-classification  | PASSED
  sv    | birgermoell/swedish-gpt                      | dane         | token-classification | PASSED
  sv    | birgermoell/swedish-gpt                      | angry-tweets | text-classification  | PASSED
@@ -110,10 +111,11 @@
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scala-nb     | text-classification  | PASSED
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scala-nn     | text-classification  | PASSED
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scala-is     | text-classification  | PASSED
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scala-fo     | text-classification  | 4
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scandiqa-da  | question-answering   | TODO
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scandiqa-no  | question-answering   | TODO
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scandiqa-sv  | question-answering   | TODO
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scala-fo     | text-classification  | PASSED
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scandiqa-da  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scandiqa-no  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ no    | NbAiLab/nb-gpt-j-6B-norpaca                  | swerec       | text-classification  | 4
  sv    | flax-community/swe-gpt-wiki                  | swerec       | text-classification  | PASSED
  sv    | flax-community/swe-gpt-wiki                  | dane         | token-classification | PASSED
  sv    | flax-community/swe-gpt-wiki                  | angry-tweets | text-classification  | PASSED
@@ -122,8 +124,8 @@
  sv    | flax-community/swe-gpt-wiki                  | norne-nb     | token-classification | PASSED
  sv    | flax-community/swe-gpt-wiki                  | norne-nn     | token-classification | PASSED
  sv    | flax-community/swe-gpt-wiki                  | mim-gold-ner | token-classification | PASSED
- sv    | flax-community/swe-gpt-wiki                  | wikiann-fo   | token-classification | 5
- sv    | flax-community/swe-gpt-wiki                  | scala-sv     | text-classification  | TODO
+ sv    | flax-community/swe-gpt-wiki                  | wikiann-fo   | token-classification | PASSED
+ sv    | flax-community/swe-gpt-wiki                  | scala-sv     | text-classification  | 5
  sv    | flax-community/swe-gpt-wiki                  | scala-da     | text-classification  | TODO
  sv    | flax-community/swe-gpt-wiki                  | scala-nb     | text-classification  | TODO
  sv    | flax-community/swe-gpt-wiki                  | scala-nn     | text-classification  | TODO
