@@ -189,7 +189,7 @@
  sv    | flax-community/swe-gpt-wiki                  | scandiqa-da  | text-classification  | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  sv    | flax-community/swe-gpt-wiki                  | scandiqa-no  | text-classification  | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  sv    | flax-community/swe-gpt-wiki                  | scandiqa-sv  | text-classification  | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- sv    | flax-community/swe-gpt-wiki                  | speed        | speed                | 4
+ sv    | flax-community/swe-gpt-wiki                  | speed        | speed                | PASSED
  multi | flax-community/nordic-gpt-wiki               | swerec       | text-classification  | PASSED
  multi | flax-community/nordic-gpt-wiki               | dane         | token-classification | PASSED
  multi | flax-community/nordic-gpt-wiki               | angry-tweets | text-classification  | PASSED
@@ -208,16 +208,16 @@
  multi | flax-community/nordic-gpt-wiki               | scandiqa-da  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  multi | flax-community/nordic-gpt-wiki               | scandiqa-no  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  multi | flax-community/nordic-gpt-wiki               | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- multi | flax-community/nordic-gpt-wiki               | speed        | speed                | 5
+ multi | flax-community/nordic-gpt-wiki               | speed        | speed                | PASSED
  sv    | lunde/gpt2-snapsvisor                        | swerec       | text-classification  | PASSED
  sv    | lunde/gpt2-snapsvisor                        | dane         | token-classification | PASSED
  sv    | lunde/gpt2-snapsvisor                        | angry-tweets | text-classification  | PASSED
  sv    | lunde/gpt2-snapsvisor                        | nore3c       | text-classification  | PASSED
- sv    | lunde/gpt2-snapsvisor                        | suc3         | token-classification  | PASSED
- sv    | lunde/gpt2-snapsvisor                        | norne-nb     | token-classification  | PASSED
- sv    | lunde/gpt2-snapsvisor                        | norne-nn     | token-classification  | PASSED
- sv    | lunde/gpt2-snapsvisor                        | mim-gold-ner | token-classification  | PASSED
- sv    | lunde/gpt2-snapsvisor                        | wikiann-fo   | token-classification  | PASSED
+ sv    | lunde/gpt2-snapsvisor                        | suc3         | token-classification | PASSED
+ sv    | lunde/gpt2-snapsvisor                        | norne-nb     | token-classification | PASSED
+ sv    | lunde/gpt2-snapsvisor                        | norne-nn     | token-classification | PASSED
+ sv    | lunde/gpt2-snapsvisor                        | mim-gold-ner | token-classification | PASSED
+ sv    | lunde/gpt2-snapsvisor                        | wikiann-fo   | token-classification | PASSED
  sv    | lunde/gpt2-snapsvisor                        | scala-sv     | text-classification  | PASSED
  sv    | lunde/gpt2-snapsvisor                        | scala-da     | text-classification  | PASSED
  sv    | lunde/gpt2-snapsvisor                        | scala-nb     | text-classification  | PASSED
