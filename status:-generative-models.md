@@ -153,7 +153,7 @@
  no    | flax-community/norsk-gpt-wiki                | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  no    | flax-community/norsk-gpt-wiki                | speed        | speed                | PASSED
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | swerec       | text-classification  | PASSED
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | dane         | token-classification | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | dane         | token-classification | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | angry-tweets | text-classification  | PASSED
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | norec        | text-classification  | PASSED
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | suc3         | token-classification | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
