@@ -111,7 +111,7 @@
  no    | pere/norwegian-gpt2-vgd                      | scala-is     | text-classification  | PASSED
  no    | pere/norwegian-gpt2-vgd                      | scala-fo     | text-classification  | PASSED
  no    | pere/norwegian-gpt2-vgd                      | scandiqa-da  | question-answering   | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- no    | pere/norwegian-gpt2-vgd                      | scandiqa-no  | question-answering   | 1 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ no    | pere/norwegian-gpt2-vgd                      | scandiqa-no  | question-answering   | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  no    | pere/norwegian-gpt2-vgd                      | scandiqa-sv  | question-answering   | 0 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  no    | pere/norwegian-gpt2-vgd                      | speed        | speed                | PASSED
  sv    | birgermoell/swedish-gpt                      | swerec       | text-classification  | PASSED
@@ -131,7 +131,7 @@
  sv    | birgermoell/swedish-gpt                      | scala-fo     | text-classification  | PASSED
  sv    | birgermoell/swedish-gpt                      | scandiqa-da  | question-answering   | 2 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  sv    | birgermoell/swedish-gpt                      | scandiqa-no  | question-answering   | 3 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- sv    | birgermoell/swedish-gpt                      | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ sv    | birgermoell/swedish-gpt                      | scandiqa-sv  | question-answering   | 1 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  sv   | birgermoell/swedish-gpt                      | speed        | speed                | PASSED
  no    | flax-community/norsk-gpt-wiki                | swerec       | text-classification  | PASSED
  no    | flax-community/norsk-gpt-wiki                | dane         | token-classification | PASSED
