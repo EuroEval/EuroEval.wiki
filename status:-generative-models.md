@@ -17,7 +17,7 @@
  da    | flax-community/dansk-gpt-wiki                | scala-fo     | text-classification  | PASSED
  da    | flax-community/dansk-gpt-wiki                | scandiqa-da  | question-answering   | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  da    | flax-community/dansk-gpt-wiki                | scandiqa-no  | question-answering   | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- da    | flax-community/dansk-gpt-wiki                | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ da    | flax-community/dansk-gpt-wiki                | scandiqa-sv  | question-answering   | 0 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  da    | flax-community/dansk-gpt-wiki                | speed        | speed                | PASSED
  no    | pere/norwegian-gpt2-social                   | swerec       | text-classification  | PASSED
  no    | pere/norwegian-gpt2-social                   | dane         | token-classification | PASSED
@@ -34,9 +34,9 @@
  no    | pere/norwegian-gpt2-social                   | scala-nn     | text-classification  | PASSED
  no    | pere/norwegian-gpt2-social                   | scala-is     | text-classification  | PASSED
  no    | pere/norwegian-gpt2-social                   | scala-fo     | text-classification  | PASSED
- no    | pere/norwegian-gpt2-social                   | scandiqa-da  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- no    | pere/norwegian-gpt2-social                   | scandiqa-no  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- no    | pere/norwegian-gpt2-social                   | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ no    | pere/norwegian-gpt2-social                   | scandiqa-da  | question-answering   | 1 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ no    | pere/norwegian-gpt2-social                   | scandiqa-no  | question-answering   | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ no    | pere/norwegian-gpt2-social                   | scandiqa-sv  | question-answering   | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  no    | pere/norwegian-gpt2-social                   | speed        | speed                | PASSED
  en    | gpt2                                         | swerec       | text-classification  | PASSED
  en    | gpt2                                         | dane         | token-classification | PASSED
@@ -72,8 +72,8 @@
  no    | pere/norwegian-gpt2                          | scala-nn     | text-classification  | PASSED
  no    | pere/norwegian-gpt2                          | scala-is     | text-classification  | PASSED
  no    | pere/norwegian-gpt2                          | scala-fo     | text-classification  | PASSED
- no    | pere/norwegian-gpt2                          | scandiqa-da  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- no    | pere/norwegian-gpt2                          | scandiqa-no  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ no    | pere/norwegian-gpt2                          | scandiqa-da  | question-answering   | 2 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ no    | pere/norwegian-gpt2                          | scandiqa-no  | question-answering   | 3 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  no    | pere/norwegian-gpt2                          | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  no    | pere/norwegian-gpt2                          | speed        | speed                | PASSED
  en    | EleutherAI/gpt-neo-125m                      | swerec       | text-classification  | PASSED
