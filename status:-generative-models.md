@@ -168,8 +168,8 @@
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scala-is     | text-classification  | PASSED
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scala-fo     | text-classification  | PASSED
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scandiqa-da  | question-answering   | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scandiqa-no  | question-answering   | 0 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scandiqa-sv  | question-answering   | 1 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scandiqa-no  | question-answering   | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | scandiqa-sv  | question-answering   | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | speed        | speed                | PASSED
  sv    | flax-community/swe-gpt-wiki                  | swerec       | text-classification  | PASSED
  sv    | flax-community/swe-gpt-wiki                  | dane         | token-classification | PASSED
