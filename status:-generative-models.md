@@ -150,7 +150,7 @@
  no    | flax-community/norsk-gpt-wiki                | scala-fo     | text-classification  | PASSED
  no    | flax-community/norsk-gpt-wiki                | scandiqa-da  | question-answering   | FIXED (upstream transformer) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  no    | flax-community/norsk-gpt-wiki                | scandiqa-no  | question-answering   | FIXED (upstream transformer) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- no    | flax-community/norsk-gpt-wiki                | scandiqa-sv  | question-answering   | 0 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ no    | flax-community/norsk-gpt-wiki                | scandiqa-sv  | question-answering   | FIXED (upstream transformer) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  no    | flax-community/norsk-gpt-wiki                | speed        | speed                | PASSED
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | swerec       | text-classification  | PASSED
  sv    | LarsJonasson/pythia-410m-deduped-sft-swedish | dane         | token-classification | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neox.configuration_gpt_neox.GPTNeoXConfig'> for this kind of AutoModel: AutoModelForTokenClassification."
@@ -187,7 +187,7 @@
  sv    | flax-community/swe-gpt-wiki                  | scala-is     | text-classification  | PASSED
  sv    | flax-community/swe-gpt-wiki                  | scala-fo     | text-classification  | PASSED
  sv    | flax-community/swe-gpt-wiki                  | scandiqa-da  | text-classification  | 1 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- sv    | flax-community/swe-gpt-wiki                  | scandiqa-no  | text-classification  | 2 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ sv    | flax-community/swe-gpt-wiki                  | scandiqa-no  | text-classification  | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  sv    | flax-community/swe-gpt-wiki                  | scandiqa-sv  | text-classification  | 3 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  sv    | flax-community/swe-gpt-wiki                  | speed        | speed                | PASSED
  multi | flax-community/nordic-gpt-wiki               | swerec       | text-classification  | PASSED
@@ -205,8 +205,8 @@
  multi | flax-community/nordic-gpt-wiki               | scala-nn     | text-classification  | PASSED
  multi | flax-community/nordic-gpt-wiki               | scala-is     | text-classification  | PASSED
  multi | flax-community/nordic-gpt-wiki               | scala-fo     | text-classification  | PASSED
- multi | flax-community/nordic-gpt-wiki               | scandiqa-da  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- multi | flax-community/nordic-gpt-wiki               | scandiqa-no  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ multi | flax-community/nordic-gpt-wiki               | scandiqa-da  | question-answering   | 0 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ multi | flax-community/nordic-gpt-wiki               | scandiqa-no  | question-answering   | 2 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  multi | flax-community/nordic-gpt-wiki               | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  multi | flax-community/nordic-gpt-wiki               | speed        | speed                | PASSED
  sv    | lunde/gpt2-snapsvisor                        | swerec       | text-classification  | PASSED
