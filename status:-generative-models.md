@@ -91,8 +91,8 @@
  en    | EleutherAI/gpt-neo-125m                      | scala-nn     | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | scala-is     | text-classification  | PASSED
  en    | EleutherAI/gpt-neo-125m                      | scala-fo     | text-classification  | PASSED
- en    | EleutherAI/gpt-neo-125m                      | scandiqa-da  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- en    | EleutherAI/gpt-neo-125m                      | scandiqa-no  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ en    | EleutherAI/gpt-neo-125m                      | scandiqa-da  | question-answering   | 2 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ en    | EleutherAI/gpt-neo-125m                      | scandiqa-no  | question-answering   | 3 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  en    | EleutherAI/gpt-neo-125m                      | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt_neo.configuration_gpt_neo.GPTNeoConfig'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  en    | EleutherAI/gpt-neo-125m                      | speed        | speed                | PASSED
  no    | pere/norwegian-gpt2-vgd                      | swerec       | text-classification  | PASSED
@@ -205,9 +205,9 @@
  multi | flax-community/nordic-gpt-wiki               | scala-nn     | text-classification  | PASSED
  multi | flax-community/nordic-gpt-wiki               | scala-is     | text-classification  | PASSED
  multi | flax-community/nordic-gpt-wiki               | scala-fo     | text-classification  | PASSED
- multi | flax-community/nordic-gpt-wiki               | scandiqa-da  | question-answering   | 0 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- multi | flax-community/nordic-gpt-wiki               | scandiqa-no  | question-answering   | 2 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- multi | flax-community/nordic-gpt-wiki               | scandiqa-sv  | question-answering   | 1 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ multi | flax-community/nordic-gpt-wiki               | scandiqa-da  | question-answering   | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ multi | flax-community/nordic-gpt-wiki               | scandiqa-no  | question-answering   | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ multi | flax-community/nordic-gpt-wiki               | scandiqa-sv  | question-answering   | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  multi | flax-community/nordic-gpt-wiki               | speed        | speed                | PASSED
  sv    | lunde/gpt2-snapsvisor                        | swerec       | text-classification  | PASSED
  sv    | lunde/gpt2-snapsvisor                        | dane         | token-classification | PASSED
@@ -224,9 +224,9 @@
  sv    | lunde/gpt2-snapsvisor                        | scala-nn     | text-classification  | PASSED
  sv    | lunde/gpt2-snapsvisor                        | scala-is     | text-classification  | PASSED
  sv    | lunde/gpt2-snapsvisor                        | scala-fo     | text-classification  | PASSED
- sv    | lunde/gpt2-snapsvisor                        | scandiqa-da  | question-answering   | 3 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- sv    | lunde/gpt2-snapsvisor                        | scandiqa-no  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
- sv    | lunde/gpt2-snapsvisor                        | scandiqa-sv  | question-answering   | ERROR "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ sv    | lunde/gpt2-snapsvisor                        | scandiqa-da  | question-answering   | FIXED (upstream transformers) "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ sv    | lunde/gpt2-snapsvisor                        | scandiqa-no  | question-answering   | 0 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
+ sv    | lunde/gpt2-snapsvisor                        | scandiqa-sv  | question-answering   | 1 "ValueError: Unrecognized configuration class <class 'transformers.models.gpt2.configuration_gpt2.GPT2Config'> for this kind of AutoModel: AutoModelForQuestionAnswering."
  sv    | lunde/gpt2-snapsvisor                        | speed        | speed                | PASSED
  sv    | dandanw/bloom-3b-sv                          | swerec       | text-classification  | ERROR "KeyError: 'transformer.h.23.mlp.dense_4h_to_h.bias'"
  en    | Isotonic/gpt_neox_225M                       | swerec       | text-classification  | ERROR "InvalidBenchmark: shape '[32, 1050, 12, 255]' is invalid for input of size 103219200"
