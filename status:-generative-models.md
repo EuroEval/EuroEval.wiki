@@ -235,3 +235,4 @@
  is    | jonfd/gpt2-igc-is                            | swerec       | text-classification  | ERROR "InvalidBenchmark: false INTERNAL ASSERT FAILED at "../c10/cuda/CUDAGraphsC10Utils.h":73, please report a bug to PyTorch. Unknown CUDA graph CaptureStatus32759"
  no    | NbAiLab/nb-gpt-j-6B-alpaca                   | swerec       | text-classification  | ERROR "InvalidBenchmark: CUDA out of memory, even with a batch size of 1!"
  no    | NbAiLab/nb-gpt-j-6B-norpaca                  | swerec       | text-classification  | ERROR "KeyError: 'transformer.h.10.attn.bias'"
+ da    | peter-sk/gpt-neox-da                         | swerec       | text-classification  | ERROR "OverflowError: can't convert negative int to unsigned"
