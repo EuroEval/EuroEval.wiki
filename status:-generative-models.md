@@ -1,5 +1,14 @@
  Lang  | Model                                        | Data         | Task                 | Result
 -------|----------------------------------------------|--------------|----------------------|---------
+ multi | north/t5_base_scand3M                        | swerec       | text-classification  | PASSED
+ multi | north/t5_base_scand3M                        | angry-tweets | text-classification  | 0
+ multi | north/t5_base_scand3M                        | norec        | text-classification  | 1
+ multi | north/t5_base_scand3M                        | scala-sv     | text-classification  | 2
+ multi | north/t5_base_scand3M                        | scala-da     | text-classification  | 3
+ multi | north/t5_base_scand3M                        | scala-nb     | text-classification  | TOOD
+ multi | north/t5_base_scand3M                        | scala-nn     | text-classification  | TODO
+ multi | north/t5_base_scand3M                        | scala-is     | text-classification  | TODO
+ multi | north/t5_base_scand3M                        | scala-fo     | text-classification  | TODO
  da    | flax-community/dansk-gpt-wiki                | swerec       | text-classification  | PASSED
  da    | flax-community/dansk-gpt-wiki                | dane         | token-classification | PASSED
  da    | flax-community/dansk-gpt-wiki                | angry-tweets | text-classification  | PASSED
