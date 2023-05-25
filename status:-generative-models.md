@@ -5,11 +5,11 @@
  multi | north/t5_base_scand3M                        | norec        | text-classification  | 1
  multi | north/t5_base_scand3M                        | scala-sv     | text-classification  | PASSED
  multi | north/t5_base_scand3M                        | scala-da     | text-classification  | PASSED
- multi | north/t5_base_scand3M                        | scala-nb     | text-classification  | 0
- multi | north/t5_base_scand3M                        | scala-nn     | text-classification  | 2
+ multi | north/t5_base_scand3M                        | scala-nb     | text-classification  | PASSED
+ multi | north/t5_base_scand3M                        | scala-nn     | text-classification  | PASSED
  multi | north/t5_base_scand3M                        | scala-is     | text-classification  | 3
- multi | north/t5_base_scand3M                        | scala-fo     | text-classification  | TODO
- multi | north/t5_base_scand3M                        | speed        | speed                | TODO
+ multi | north/t5_base_scand3M                        | scala-fo     | text-classification  | 0
+ multi | north/t5_base_scand3M                        | speed        | speed                | 2
  da    | flax-community/dansk-gpt-wiki                | swerec       | text-classification  | PASSED
  da    | flax-community/dansk-gpt-wiki                | dane         | token-classification | PASSED
  da    | flax-community/dansk-gpt-wiki                | angry-tweets | text-classification  | PASSED
